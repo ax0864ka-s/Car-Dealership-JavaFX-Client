@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="se.lu.ics.controllers.MainViewController">
+
+    <children>
+        <!-- Title -->
+        <Text layoutX="250.0" layoutY="50.0" style="-fx-font-size: 24px;" text="Main Menu" />
+
+        <!-- Buttons for Navigation -->
+        <Button fx:id="buttonCars" layoutX="14.0" layoutY="103.0" onAction="#handleButtonCars" prefHeight="73.0" prefWidth="168.0" text="Cars" />
+
+        <Button fx:id="buttonFinanceAgreements" layoutX="218.0" layoutY="103.0" onAction="#handleButtonFinanceAgreements" prefHeight="73.0" prefWidth="168.0" text="Finance Agreements" />
+
+        <Button fx:id="buttonCustomers" layoutX="418.0" layoutY="103.0" onAction="#handleButtonCustomers" prefHeight="73.0" prefWidth="168.0" text="Customers" />
+
+    </children>
+</AnchorPane>
